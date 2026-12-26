@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fluffy Friends Coloring Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>🐻 Fluffy Friends</h1>
+    <p id="homeText">Choose your favorite animal!</p>
+
+    <div class="animals">
+
+    <div class="animal" >
+        <img src="images/Brown Blue and Green Illustrated Fluffy Friends Coloring Book (3)/Raccoon.png" alt="Raccoon">
+        <h3>Raccoon</h3>
+    </div>
+
+    <div class="animal">
+       <img src="images/Brown Blue and Green Illustrated Fluffy Friends Coloring Book (3)/Duck.png" alt="Duck"> 
+        <h3>Duck</h3>
+    </div>
+
+    <div class="animal">
+        <img src="images/Brown Blue and Green Illustrated Fluffy Friends Coloring Book (3)/panda.png" alt="Panda">
+        <h3>Panda</h3>
+    </div>
+
+    <div class="animal">
+        <img src="images/Brown Blue and Green Illustrated Fluffy Friends Coloring Book (3)/bear.png" alt="Bear">
+        <h3>Bear</h3>
+    </div>
+
+    <div class="animal">
+        <img src="images/Brown Blue and Green Illustrated Fluffy Friends Coloring Book (3)/mouse.png" alt="Mouse">
+        <h3>Mouse</h3>
+    </div>
+
+    <div class="animal">
+       <img src="images/Brown Blue and Green Illustrated Fluffy Friends Coloring Book (3)/kitten.png" alt="Kitten">
+        <h3>Kitten</h3>
+    </div>
+
+    <div class="animal">
+        <img src="images/Brown Blue and Green Illustrated Fluffy Friends Coloring Book (3)/penguin.png" alt="Penguin">
+        <h3>Penguin</h3>
+    </div>
+
+   
+
+    <div class="animal">
+      <img src="images/Brown Blue and Green Illustrated Fluffy Friends Coloring Book (3)/Gazelle.png" alt="Gazelle"> 
+        <h3>Gazelle</h3>
+    </div>
+
+    <div class="animal">
+        <img src="images/Brown Blue and Green Illustrated Fluffy Friends Coloring Book (3)/rabbit.png" alt="Rabbit">
+        <h3>Rabbit</h3>
+    </div>
+
+    <div class="animal">
+        <img src="images/Brown Blue and Green Illustrated Fluffy Friends Coloring Book (3)/frog.png" alt="Frog">
+        <h3>Frog</h3>
+    </div>
+
+    <div class="animal">
+        <img src="images/Brown Blue and Green Illustrated Fluffy Friends Coloring Book (3)/fox.png" alt="Fox">
+        <h3>Fox</h3>
+    </div>
+
+    <div class="animal">
+       <img src="images/Brown Blue and Green Illustrated Fluffy Friends Coloring Book (3)/pig.png" alt="Pig"> 
+        <h3>Pig</h3>
+    </div>
+
+    <div class="animal">
+        <img src="images/Brown Blue and Green Illustrated Fluffy Friends Coloring Book (3)/Bee.png" alt="Bee">
+        <h3>Bee</h3>
+    </div>
+
+    <div class="animal">
+       <img src="images/Brown Blue and Green Illustrated Fluffy Friends Coloring Book (3)/Beaver.png" alt="Beaver">
+        <h3>Beaver</h3>
+    </div>
+
+    <div class="animal">
+        <img src="images/Brown Blue and Green Illustrated Fluffy Friends Coloring Book (3)/koala.png" alt="Koala">    
+        <h3>Koala</h3>
+    </div>
+
+ </div>
+ 
+<div class="coloring-page" id="coloringPage">
+
+    <div class="game-header">
+        <h2>Let's Color! 🎨</h2>
+
+        <div class="tools">
+            <button onclick="undoColor()" title="Undo">↶</button>
+            <button onclick="redoColor()" title="Redo">↷</button>
+            <button onclick="downloadDrawing()" title="Download">⬇</button>
+            <button onclick="clearDrawing()" title="Clear">✕</button>
+            <button class="back-button()" onclick="goHome()" title="Home">🏠</button>
+        </div>
+    </div>
+
+    <div class="game-layout">
+
+        <div class="palette">
+            <button style="background:#ff5252" onclick="chooseColor('#ff5252')"></button>
+            <button style="background:#ff9800" onclick="chooseColor('#ff9800')"></button>
+            <button style="background:#ffeb3b" onclick="chooseColor('#ffeb3b')"></button>
+            <button style="background:#4caf50" onclick="chooseColor('#4caf50')"></button>
+            <button style="background:#2196f3" onclick="chooseColor('#2196f3')"></button>
+            <button style="background:#9c27b0" onclick="chooseColor('#9c27b0')"></button>
+            <button style="background:#ff80ab" onclick="chooseColor('#ff80ab')"></button>
+            <button style="background:#795548" onclick="chooseColor('#795548')"></button>
+            <button style="background:#222222" onclick="chooseColor('#222222')"></button>
+            <button style="background:white" onclick="chooseColor('#ffffff')"></button>
+        </div>
+
+        <div class="canvas-container">
+            <canvas id="drawingCanvas" width="700" height="700"></canvas>
+        </div>
+
+    </div>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
+
